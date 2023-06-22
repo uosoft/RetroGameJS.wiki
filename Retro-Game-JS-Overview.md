@@ -44,6 +44,7 @@
 | frameRateOff() | フレームレートを非表示 |
 
 # Class RGSprite
+## Method
 | method name | description | parameter | return |
 | --- | --- | --- | --- |
 | setPatternStringData(data) | 画面サイズの指定 | dataX座標一列のドット単位を16進数のカラーコード文字列とした配列データ<br>&nbsp;&nbsp;黄色い円のデータ例<br/>&nbsp;&nbsp;&nbsp;&nbsp;[<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"000AA000",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"00A00A00",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"0A0000A0",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"A000000A",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"A000000A",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"0A0000A0",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"00A00A00",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"000AA000",<br/>&nbsp;&nbsp;&nbsp;&nbsp;] | |
