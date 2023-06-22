@@ -1,23 +1,23 @@
 # Color code
 カラーコードはMSXを意識したものが定義してあります。
-| color code | name |
-| --- | --- |
-| 0 | 透明 |
-| 1 | 黒 |
-| 2 | 緑 |
-| 3 | 明るい緑 |
-| 4 | 暗い青 |
-| 5 | 明るい青 |
-| 6 | 暗い赤 |
-| 7 | 水色 |
-| 8 | 赤 |
-| 9 | 明るい赤 |
-| 10 | 黄色 |
-| 11 | 明るい黄色 |
-| 12 | 暗い緑 |
-| 13 | 紫 |
-| 14 | 灰色 |
-| 15 | 白 |
+| color code | hex | name |
+| --- | --- | --- |
+| 0 | 0 | 透明 |
+| 1 | 1 | 黒 |
+| 2 | 2 | 緑 |
+| 3 | 3 | 明るい緑 |
+| 4 | 4 | 暗い青 |
+| 5 | 5 | 明るい青 |
+| 6 | 6 | 暗い赤 |
+| 7 | 7 | 水色 |
+| 8 | 8 | 赤 |
+| 9 | 9 | 明るい赤 |
+| 10 | A | 黄色 |
+| 11 | B | 明るい黄色 |
+| 12 | C | 暗い緑 |
+| 13 | D | 紫 |
+| 14 | E | 灰色 |
+| 15 | F | 白 |
 
 # Class RGScreen
 
@@ -42,4 +42,13 @@
 | scanKey(key) | キーの押下状態をチェック | key 調査するキーの文字列またはコード<br/>&nbsp;&nbsp;指定する値はJavaScriptのキー入力関連のイベントで取得できる値に準拠します。| true 押下されている<br/>false 押下されていない |
 | printFrameRate() | フレームレートを表示 |
 | frameRateOff() | フレームレートを非表示 |
+
+# Class RGSprite
+| method name | description | parameter | return |
+| --- | --- | --- | --- |
+| setPatternStringData(data) | 画面サイズの指定 | dataX座標一列のドット単位を16進数のカラーコード文字列とした配列データ<br>&nbsp;&nbsp;黄色い円のデータ例<br/>&nbsp;&nbsp;&nbsp;&nbsp;[<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"000AA000",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"00A00A00",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"0A0000A0",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"A000000A",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"A000000A",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"0A0000A0",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"00A00A00",<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"000AA000",<br/>&nbsp;&nbsp;&nbsp;&nbsp;] | |
+| put(x, y) | スプライトの表示 | x X座標<br/>y Y座標<br/> | |
+| off() | スプライトの非表示 | x X座標<br/>y Y座標<br/> | |
+| getPosition() | 画面サイズの指定取得 | | {'x':X座標, 'y':Y座標} |
+| getColliderSplites() | 衝突しているスプライトオブジェクトの取得 | | 衝突しているオブジェクトの配列 |
 
